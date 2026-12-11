@@ -4,4 +4,4 @@ pandas
 scikit-learn
 nltk
 rouge-score
-gensim
+gensim==4.4.0
