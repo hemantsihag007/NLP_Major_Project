@@ -1,0 +1,9 @@
+-r major.txt
+torch>=2.6
+transformers>=4.48,<5
+sentencepiece
+sacremoses
+gensim>=4.3.3
+peft
+accelerate
+matplotlib
